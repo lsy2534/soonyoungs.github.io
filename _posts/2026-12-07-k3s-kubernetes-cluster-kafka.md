@@ -1,8 +1,8 @@
 ---
 layout: post
 title: 노트북 3대로 k3s 쿠버네티스 클러스터 만들고 카프카 올리기
-date: 2026-12-07 12:00 +0900
-last_modified_at: 2026-12-07 12:00:00 +0900
+date: 2026-12-07 11:50 +0900
+last_modified_at: 2026-12-07 11:50:00 +0900
 tags: [Kubernetes, k3s, Kafka, Strimzi, Headlamp, AlmaLinux, Troubleshooting]
 categoie: [Kubernetes, Infra]
 topic: true
